@@ -1,0 +1,130 @@
+$padding-px: 15px 15px;
+
+body{
+    margin: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: antiquewhite;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    height: 10vh;
+    background-color: beige;
+    margin: 0px;
+    button{
+        border: 2px solid black;
+        flex: 1;
+        background-color: lightpink;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+        font-size: 1.2rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        transition: 0.15s ease-in;
+        &:focus{
+            background-color: orange;
+        }
+    }
+}
+
+#content{
+    display: flex;
+    justify-content: center;
+    .home-style{
+        display: flex;
+        flex-direction: column;
+        background-color: lightblue;
+        align-items: center;
+        justify-content: center ;
+        height: 120vh;
+        width: 100vw;
+        h1{
+            font-size: 4rem;
+            border: 3px solid black ;
+            border-radius: 20px;
+            padding: $padding-px
+        }
+        #description{
+            border-radius: 8px;
+            padding: $padding-px;
+            width: 60%;
+            font-size: 1.2rem;
+            border: 3px solid black;
+        }
+        .hours-div{
+            display: flex;
+            flex-direction: column;
+            width: 40%;
+            align-items: center;
+            border-radius: 8px;
+            border: 2px solid black;
+            h2{
+                margin-bottom: 0px;
+                margin-right: 200px;
+            }
+        }
+        .location{
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            margin-top: 10px;
+            align-items: center;
+            border: 2px solid black;
+            h2{
+                margin-right: 200px;
+            }
+        }
+    }
+    .menu-content{
+        background-color: beige;
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        .beverages,
+        .food{
+            font-size: 1.5rem;
+            article{
+                width: 30vw;
+                border: 2px solid black;
+                margin-bottom: 10px;
+                .p1{
+                    font-size: 1.7rem;
+                    font-weight: bold;
+                }
+                img{
+                   height: 300px;
+                }
+                .p3{
+                    font-weight: bold;
+                    font-size: 1.7rem;
+                }
+            }
+        }
+    }
+    .contact-content{
+        font-size: 1.5rem;
+        background: rgb(199, 198, 198);
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        div{
+            display: flex;
+            width: 20%;
+            justify-content: center;
+            align-items: center;
+            height: 20vh;
+            border: 2px solid black;
+            margin-bottom: 20px;
+            margin-top: 20px;
+            padding: 20px;
+        }
+    }
+}
+
+
+
